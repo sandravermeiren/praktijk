@@ -32,8 +32,7 @@ a{color:#2f1d10;font-weight:700}
 <h1>Sandra Vermeiren</h1>
 <div class="orn" aria-hidden="true"></div>
 <p class="soon">Binnenkort meer</p>
-<p>Mijn nieuwe website is in de maak. Hier vind je binnenkort alles over mijn praktijk voor coaching en traumawerk.</p>
-<p><a href="mailto:sandra@sandravermeiren.be">sandra@sandravermeiren.be</a></p>
+<p>Mijn nieuwe website is in de maak.</p>
 </main>
 </body>
 </html>`;
