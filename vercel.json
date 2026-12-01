@@ -47,31 +47,10 @@
       ]
     }
   ],
-  "redirects": [
+  "rewrites": [
     {
-      "source": "/weversveld",
-      "destination": "/weversmagie",
-      "permanent": true
-    },
-    {
-      "source": "/praktijk/integraal-holistische-coaching",
-      "destination": "/werkvormen#integraal-holistische-coaching",
-      "permanent": true
-    },
-    {
-      "source": "/praktijk/opstellingswerk",
-      "destination": "/werkvormen#opstellingswerk",
-      "permanent": true
-    },
-    {
-      "source": "/praktijk/lichaamsgericht-traumawerk",
-      "destination": "/werkvormen#lichaamsgericht-traumawerk",
-      "permanent": true
-    },
-    {
-      "source": "/praktijk/energetisch-werk",
-      "destination": "/werkvormen#energetisch-werk",
-      "permanent": true
+      "source": "/(.*)",
+      "destination": "/api/soon"
     }
   ]
 }

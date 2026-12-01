@@ -58,4 +58,3 @@ User-agent: Googlebot
 Allow: /
 Disallow: /api/
 
-Sitemap: https://sandravermeiren.be/sitemap.xml
